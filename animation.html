@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            height: 450px;
+            background-color: rgb(218, 206, 206);
+        }
+        .box{
+            height: 100px; width:100px ; border-radius: 100p;
+           animation-name: class ; 
+           animation-delay: 2s;
+           animation-duration: 10s;
+           animation-iteration-count: infinite;
+           animation-timing-function: ease-in-out;
+           animation-direction: alternate;
+           position: absolute;
+
+        }
+        @keyframes class
+        {
+         0%{
+            left:0px; top: 0px;
+            background-color: rgb(151, 230, 24); 
+            transform: rotate(0deg); }
+            50%{
+                left: 300px; top: 150px;
+            background-color: rgb(209, 6, 6); 
+            transform: rotate(180deg);   
+        }
+
+            100%{ left: 0px; top: 350px;
+            background-color: rgb(55, 16, 230);    
+            transform: rotate(360dg); }      
+            
+            
+        }
+</style>
+</head>
+<body>
+   <div class="container">
+    <div class="box"></div>
+   </div>
+</body>
+</html>
